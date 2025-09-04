@@ -1,0 +1,43 @@
+# ===========================
+# Arquivos de build e executáveis
+# ===========================
+
+# Executáveis gerados pelo GCC
+
+*.exe
+*.out
+*.o
+*.obj
+
+# Arquivos temporários do compilador
+
+*.log
+*.tmp
+
+# ===========================
+# VSCode
+# ===========================
+
+.vscode/
+*.code-workspace
+
+# ===========================
+# MacOS
+# ===========================
+
+.DS_Store
+
+# ===========================
+# Windows
+# ===========================
+
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Arquivos do sistema/backup
+# ===========================
+
+*.bak
+*.swp
+*~
